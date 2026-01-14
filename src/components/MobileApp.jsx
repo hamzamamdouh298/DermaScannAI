@@ -22,7 +22,7 @@ const MobileApp = () => {
                             {/* App Screen Image */}
                             <div className="h-full w-full bg-slate-50 relative">
                                 <img
-                                    src="/app-screen.png"
+                                    src={`${import.meta.env.BASE_URL}app-screen.png`}
                                     alt="DermaScanAI App Screen"
                                     className="absolute inset-0 w-full h-full object-cover"
                                 />

@@ -28,7 +28,7 @@ const Navbar = () => {
                 <div className="flex justify-between items-center">
                     <div className="flex-shrink-0 flex items-center gap-2 cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
                         <div className="h-14 w-14 flex items-center justify-center">
-                            <img src="/logo.png" alt="Derma ScannAI Logo" className="h-full w-full object-contain" />
+                            <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Derma ScannAI Logo" className="h-full w-full object-contain" />
                         </div>
                         <span className="font-bold text-xl tracking-tight text-slate-800">Derma ScannAI</span>
                     </div>
